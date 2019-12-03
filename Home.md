@@ -13,6 +13,7 @@ This wiki captures the documentation from the November 2019 Design Thinking work
 * The medical data analyst needs to be able to provide recommendations about treatment or behavioral (short and long term) actions or changes to take after the mission based on aggregated data and patterns. The firefighter can also view this.
 
 ## Milestones
+To be digitized from the stickie notes
 
 ## Tasks
 To be captured in the GitHub project board
