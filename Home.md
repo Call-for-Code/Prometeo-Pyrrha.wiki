@@ -22,4 +22,5 @@ To be captured in the GitHub project board
 To be digitized from the stickie notes
 
 ## Roles
-To be staffed with an IBM Service Corps team
+To be staffed with an IBM Service Corps team.
+
