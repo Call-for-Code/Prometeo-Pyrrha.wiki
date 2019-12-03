@@ -1,1 +1,1 @@
-Welcome to the Prometeo wiki!
+This wiki captures the documentation from the November 2019 Design Thinking workshop to determine the current state of Prometeo, the 30/60/90 day outlook for development milestones, and the roles needed to be filled by an IBM Service Corps team.
