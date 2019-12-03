@@ -24,3 +24,18 @@ To be digitized from the stickie notes
 ## Roles
 To be staffed with an IBM Service Corps team.
 
+* Hardware engineer
+* Firmware engineer
+* Developer
+* Design/User Experience/Branding
+* Architect/advisor/advocate/IBM Cloud expert
+* DevOps/Infrastructure specialist
+* Data scientist/Analyst
+* Health/domain expert
+* Tester/QA
+* Digital content creator
+* Communications/marketing/ecosystem liaison
+* Logistics/operations
+* Project manager/scrum master
+* Legal/regulations/security
+
