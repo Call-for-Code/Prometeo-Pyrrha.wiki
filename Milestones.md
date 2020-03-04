@@ -34,7 +34,7 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 **Main targets:**
 - Test 5G connectivity, device update to support 5G
 - Test Device working off-line with Prometeo rearquitecture suppporting Edge platform
-- Test Centralized device management for several firefighters' departments/sites
+- Test Centralized device management for several firefighters' departments/sites with Edge platform
 
 # Milestone 3. June, 3rd Prometeo Testing, New Platform and Global Testing (Barcelona, California, Australia, Argentina)
 **Main targets:**
