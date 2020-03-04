@@ -1,3 +1,5 @@
+## Device Connectivity Capabilities
+
 **Wifi**
 
 First Prometeo Device: wifi connectivity through the firefighter's mobile phone.
