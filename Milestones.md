@@ -10,8 +10,12 @@ From the prototype with simulated data to Prometeo version 1 with real data from
 - Test the sensors in the field. Test temperatura&humidity sensors and the new sensor that was added in the device to monitor CO concentration.
 - Have real data from firefighters' environment when they are working on prescribed burns with real fire.
 - Collect suggestions from firefighters
+- Test connectivity with Project Owl local network
 
 **Results:**
+- The case was strong enough to work properly during the 2 days of prescribed burns
+- The 3 sensors collected real data from the environment without any issue to remark
+- Connectivity through local network (ducks from Project Owl) worked well
 - Good feedback from firefighters about the solution. Casing to be improved. 
 - Device survey: (1) Design 3,7/5 ; (2) Size 3,8/5; (3) Weight 4,2/5; Battery life 3,8/5; Overall score 4,1/5
 - Suggestions: Fireproof, blameproof, waterproof, stronger device, more robust, unbreakeable, with better clip, velcro, carabiner/metacrafter, without cable or elements outside, other allocations (on the left side of the jacket to avoid
