@@ -33,6 +33,7 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 
 # Milestone 2. May, 2nd Prometeo Testing, New Case and Connectivity options (5G, Edge)
 **Main targets:**
+- Test new device: Fireproof, waterproof, unbreakeable, with better clip, sensors and microcontroller
 - Test 5G connectivity, device update to support 5G
 - Test Device working off-line with Prometeo rearquitecture suppporting Edge platform
 - Test Centralized device management for several firefighters' departments/sites with Edge platform
