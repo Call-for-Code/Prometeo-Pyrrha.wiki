@@ -14,7 +14,7 @@ From the prototype with simulated data to Prometeo version 1 with real data from
 
 **Results:**
 - The case was strong enough to work properly during the 2 days of prescribed burns
-- The 3 sensors collected real data from the environment without any issue to remark
+- The 3 sensors collected real data from the environment (T, H, CO concentration) without any issue to remark
 - Connectivity through local network (ducks from Project Owl) worked well
 - Good feedback from firefighters about the solution. Casing to be improved. 
 - Device survey: (1) Design 3,7/5 ; (2) Size 3,8/5; (3) Weight 4,2/5; Battery life 3,8/5; Overall score 4,1/5
