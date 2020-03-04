@@ -1,6 +1,6 @@
-# 3 Milestones in the 1st half of Prometeo Platform (H1'2020)
+# Three Milestones in the 1st six months of Prometeo Platform (H1'2020)
 
-## # Milestone 1. February-March, 1st Prometeo Testing with real data
+## # Milestone 1. February-March'2020, 1st Prometeo Testing with real data
 From the prototype with simulated data to Prometeo version 1 with real data from firefighters in the field
 
 ### ## Milestone 1.1. February 10-11, 2020: First Prometeo Testing + Monitoring in the field
@@ -33,7 +33,7 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 - Test the monitoring activities in the Command Center (what to do with each colour alert)
 
 
-## # Milestone 2. May, 2nd Prometeo Testing, New Case, Connectivity options (5G, Edge) and forest fire testing
+## # Milestone 2. May'2020, 2nd Prometeo Testing, New Case, Connectivity options (5G, Edge) and forest fire testing
 **Main targets:**
 - Test new device: Fireproof, waterproof, unbreakeable, with better clip, sensors and microcontroller
 - Test 5G connectivity, device update to support 5G
@@ -41,7 +41,7 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 - Test Centralized device management for several firefighters' departments/sites with Edge platform
 - Compare real data in prescribed burns vs real data in forest fires (forest fire risk season)
 
-## # Milestone 3. June, 3rd Prometeo Testing, New Platform and Global Testing (Barcelona, California, Australia, Argentina)
+## # Milestone 3. June'2020, 3rd Prometeo Testing, New Platform and Global Testing (Barcelona, California, Australia, Argentina)
 **Main targets:**
 - Add additional variables to the machine learning model (environmental+ firefighters' data)
 - Test solution interface with other devices
