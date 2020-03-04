@@ -7,7 +7,7 @@ From the prototype with simulated data to Prometeo version 1 with real data from
 **Main targets:**
 
 - Test the casing. A new case was built to protect the sensors. 3D printing.
-- Test the sensors in the field. Test temperatura&humidity sensors and the new sensor that was added in the device to monitor CO concentration.
+- Test the sensors in the field. Test temperature&humidity sensors and the new sensor that was added in the device to monitor CO concentration.
 - Have real data from firefighters' environment when they are working on prescribed burns with real fire.
 - Collect suggestions from firefighters
 - Test connectivity with Project Owl local network
