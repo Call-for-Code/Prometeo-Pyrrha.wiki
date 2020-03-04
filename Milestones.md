@@ -1,14 +1,21 @@
 # Milestone 1. February-March, 1st Prometeo Testing with real data
-From the prototype in October with simulated data to Prometeo version 1 with real data from firefighters in the field
+From the prototype with simulated data to Prometeo version 1 with real data from firefighters in the field
 
 ## Milestone 1.1. February 10-11, 2020: First Prometeo Testing + Monitoring in the field
 10 firefighters tested Prometeo with real fire in a prescribed burn (Olivella, Barcelona)
-Main targets:
+
+**Main targets:**
+
 - Test the casing. A new case was built to protect the sensors. 3D printing.
 - Test the sensors in the field. Test temperatura&humidity sensors and the new sensor that was added in the device to monitor CO concentration.
 - Have real data from firefighters' environment when they are working on prescribed burns with real fire.
-Results:
+- Collect suggestions from firefighters
+
+**Results:**
 - Good feedback from firefighters about the solution. Casing to be improved. 
+- Device survey: (1) Design 3,7/5 ; (2) Size 3,8/5; (3) Weight 4,2/5; Battery life 3,8/5; Overall score 4,1/5
+- Suggestions: Fireproof, blameproof, waterproof, stronger device, more robust, unbreakeable, with better clip, velcro, carabiner/metacrafter, without cable or elements outside, other allocations (on the left side of the jacket to avoid
+being in the radio location, on the bag, on the helmet, on the belt, in the back, integrated in to the jacket), Smaller and thinner,CO sensor hot in the end of the sesión,cover the sensors, only 1 case not 3 elements, better battery
 
 
 ## Milestone 1.2. March 11, 2020: Prometeo testing in the field + Monitoring by Firefighters' Command Center 
