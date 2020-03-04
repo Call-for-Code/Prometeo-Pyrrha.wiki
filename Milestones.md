@@ -25,6 +25,7 @@ being in the radio location, on the bag, on the helmet, on the belt, in the back
 ## Milestone 1.2. March 11, 2020: Prometeo testing in the field + Monitoring by Firefighters' Command Center 
 9 firefithters will test Prometeo with real fire in a prescribed burn (site to be defined)     
 Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in Cerdanyola (Barcelona)
+
 **Main targets:**
 - Devices Will be delivered to the firefighters and they will test them by their own. Test behaviour ownership&device management
 - Test the monitoring activities in the Command Center (what to do with each colour alert)
