@@ -31,12 +31,13 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 - Test the monitoring activities in the Command Center (what to do with each colour alert)
 
 
-# Milestone 2. May, 2nd Prometeo Testing, New Case and Connectivity options (5G, Edge)
+# Milestone 2. May, 2nd Prometeo Testing, New Case, Connectivity options (5G, Edge) and forest fire testing
 **Main targets:**
 - Test new device: Fireproof, waterproof, unbreakeable, with better clip, sensors and microcontroller
 - Test 5G connectivity, device update to support 5G
 - Test Device working off-line with Prometeo rearquitecture suppporting Edge platform
 - Test Centralized device management for several firefighters' departments/sites with Edge platform
+- Compare real data in prescribed burns vs real data in forest fires (forest fire risk season)
 
 # Milestone 3. June, 3rd Prometeo Testing, New Platform and Global Testing (Barcelona, California, Australia, Argentina)
 **Main targets:**
@@ -45,3 +46,4 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 - Test Prometeo improvements in real-time capabilities and trend-analysis capabilities
 - Have real data from firefighters in other countries
 - Collect suggestions from firefighters in other countries
+-  Compare real data in prescribed burns vs real data in forest fires (forest fire risk season) in different locations
