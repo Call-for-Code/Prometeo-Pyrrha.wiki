@@ -9,6 +9,9 @@ Strength: Easy and quick implementation.
 
 Weakness: there are countries with no global mobile coverage. Example: Australia
 
+**Bluetooth LTE**
+Working on the enrolment tjrough Bluetooth
+
 **Local Network/Project Owl**
 
 Testing done in February'2020 with good results
