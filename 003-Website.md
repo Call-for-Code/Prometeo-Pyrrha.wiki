@@ -1,4 +1,4 @@
-Prometeo Website in Engligh:
+Prometeo Website in English:
 
 www.prometeoplatform.com
 
