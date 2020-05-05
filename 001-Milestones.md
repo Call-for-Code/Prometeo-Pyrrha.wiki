@@ -39,9 +39,10 @@ Prometeo dashboard&alerts will be monitored by Firefighters' Command Center in C
 - Test 5G connectivity, device update to support 5G
 - Test Device working off-line with Prometeo rearquitecture suppporting Edge platform
 - Test Centralized device management for several firefighters' departments/sites with Edge platform
-- Compare real data in prescribed burns vs real data in forest fires (forest fire risk season)
+- Compare real data in prescribed burn vs real data in forest fires (forest fire risk season)
+- Covid19# confinament from 15/03/2020. Several activities have been postponed.
 
-## # Milestone 3. June'2020, 3rd Prometeo Testing, New Platform and Global Testing (Barcelona, California, Australia, Argentina)
+## # Milestone 3. Sept-Dec'2020, 3rd Prometeo Testing, New Platform and Global Testing (Barcelona, California, Australia, Argentina) (Calendar under revision due to coronavirus crisis )
 **Main targets:**
 - Add additional variables to the machine learning model (environmental+ firefighters' data)
 - Test solution interface with other devices
