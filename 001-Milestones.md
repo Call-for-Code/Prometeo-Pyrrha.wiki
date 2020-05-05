@@ -1,4 +1,4 @@
-# Three Milestones in the 1st six months of Prometeo Platform (H1'2020)
+# Three Milestones in the 1st year of Prometeo Platform (2020)
 
 ## # Milestone 1. February-March'2020, 1st Prometeo Testing with real data
 From the prototype with simulated data to Prometeo version 1 with real data from firefighters in the field
