@@ -12,7 +12,7 @@ Notes for May 6
 * The truck tour still in the plan. Will include a Prometeo feature.
 
 Notes for April 29
-* 
+* Will revisit GitHub tasks to reflect new status and goals
 
 Notes for April 22
 * 
