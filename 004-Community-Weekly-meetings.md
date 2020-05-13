@@ -21,13 +21,16 @@ Notes for April 15
 * No meeting
 
 Notes for April 8
-* 
+* Marco to send over due diligence documents
+* Met with startup incubator.
 
-Notes for April 1
-* 
+Notes for April 2
+* Had a kickoff meeting with the startup incubator. May be able to network with partner orgs there.
+* Looking into access to 5G lab by large telco. May have to wait till after pandemic.
+* Setting up edge computing meeting with Rob High.
 
 Notes for March 25
-* 
+* Joan held webinar with firefighter org over Zoom
 
 Notes for March 18
 * 
