@@ -1,5 +1,5 @@
 Notes for May 27
-* 
+* TBD
 
 Notes for May 20
 * Once MOU signed after entity activation, we can confirm 6/1 start date for IBM Service Corps team.
@@ -28,7 +28,7 @@ Notes for April 29
 * Will revisit GitHub tasks to reflect new status and goals
 
 Notes for April 22
-* 
+* TBD
 
 Notes for April 15
 * No meeting
@@ -46,10 +46,10 @@ Notes for March 25
 * Joan held webinar with firefighter org over Zoom
 
 Notes for March 18
-* 
+* TBD
 
 Notes for March 11
-* 
+* TBD
 
 Notes for March 4
 * Legal structure, costs, and needs to support
