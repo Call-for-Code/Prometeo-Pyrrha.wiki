@@ -1,3 +1,16 @@
+Notes for May 27
+* 
+
+Notes for May 20
+* Once MOU signed after entity activation, we can confirm 6/1 start date for IBM Service Corps team.
+* IBM to propose IBM SC meeting schedule.
+* Prometeo will send logo over for use on callforcode.org as a sponsor.
+* Will also have a separate sponsorship discussion.
+* Derek working through accounts issues.
+* Brandi connected about media story follow up.
+* Salome updated GitHub with new issues: Have several decision points. Want 6 variables related to smoke, plus GPS, plus memory. Upgrading sensors as well. Added decision point for connectivity. Added one for security. One for enrollment/entitlement. Add section for exploring telco and device manufacturer integration.
+* Salome is preparing a deck: 1. Hardware device 2. Solution architecture with different network connections. 3. Software platform (dashboard and smartphone). 4. Machine learning model (realtime and historical data) plus feedback
+
 Notes for May 13
 * Need to close on MOU, T&C complete. Once that's done, are clear to confirm IBM SC start date.
 * Had meeting with Android device maker, need to propose possible integration scenarios. Will connect with local contact.
